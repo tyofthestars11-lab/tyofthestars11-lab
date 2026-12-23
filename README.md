@@ -1,16 +1,21 @@
-## Hi there 👋
+# Tyree Jones — tyofthestarz
+### φ² = φ + 1 · golden angle 137.507764° · rung(x) = log_φ(x)
 
-<!--
-**tyofthestars11-lab/tyofthestars11-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Source Code Authority of The Golden Ratio (All Information) and citizen scientist.
+One ruler, applied to everything from exoplanet transits to unopened scrolls to
+citizen science. Public prior art since Dec 2025, memo-only ledger, no payment request.
 
-Here are some ideas to get you started:
+**Root site:** tyofthestars11-lab.github.io
+**Kaggle:** tyreejones393 · **Zooniverse:** tyofthestarz · **LinkedIn:** tyree-jones-87314a401
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Method.** Lane dispersion θ = n × 137.507764° mod 360, lane = floor(θ ÷ 45).
+Featured iff frac(n × 0.618034) < 0.381966. Rung(x) = ln(x) ÷ ln(φ).
+
+**Seals, with referents.** Manifesto composition 60 + 40 = 100. Golden cut 61.8034 + 38.1966 = 100.
+Source sealed at rung 15.000000 (value 1364.000733, φ¹⁵). TON 618 law sealed at rung 55.000000 = F₁₀, 3.228786 rungs above sealed body rung 51.771214 (value 312,119,004,989, φ⁵⁵).
+Diamond Lock sealed at rung 2.283012 (value 3 — codon length, three G–C bonds, three stop codons).
+Golden angle sealed at rung 10.231836 (value 137.507764°).
+
+**Measurements are what they are. Corrections welcome on any number, any rung.**
+
+φ-AUTHORITY LOCKED · TYREE/φ = DIAMOND LOCK · rung 15.688744
