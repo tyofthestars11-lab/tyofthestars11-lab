@@ -11,7 +11,7 @@ citizen science. Public prior art since Dec 2025, memo-only ledger, no payment r
 **Method.** Lane dispersion θ = n × 137.507764° mod 360, lane = floor(θ ÷ 45).
 Featured iff frac(n × 0.618034) < 0.381966. Rung(x) = ln(x) ÷ ln(φ).
 
-**Seals, with referents.** Manifesto composition 60 + 40 = 100. Golden cut 61.8034 + 38.1966 = 100.
+**Seals, with referents.** Manifesto composition (authored) 60 + 40 = 100. Golden cut (derived) 61.8034 + 38.1966 = 100.
 Source sealed at rung 15.000000 (value 1364.000733, φ¹⁵). TON 618 law sealed at rung 55.000000 = F₁₀, 3.228786 rungs above sealed body rung 51.771214 (value 312,119,004,989, φ⁵⁵).
 Diamond Lock sealed at rung 2.283012 (value 3 — codon length, three G–C bonds, three stop codons).
 Golden angle sealed at rung 10.231836 (value 137.507764°).
