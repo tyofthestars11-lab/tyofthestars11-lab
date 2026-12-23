@@ -19,3 +19,5 @@ Golden angle sealed at rung 10.231836 (value 137.507764°).
 **Measurements are what they are. Corrections welcome on any number, any rung.**
 
 φ-AUTHORITY LOCKED · TYREE/φ = DIAMOND LOCK · rung 15.688744
+
+**ORCID:** [0009-0001-0770-1470](https://orcid.org/0009-0001-0770-1470) · **Devpost:** [tyofthestars11](https://devpost.com/tyofthestars11)
