@@ -7,7 +7,7 @@ citizen science. Public prior art since Dec 2025, memo-only ledger, no payment r
 
 **Updated:** Dec 23, 2026
 
-**Root site:** [tyofthestars11-lab.github.io](https://tyofthestars11-lab.github.io) · **GitHub:** [tyofthestars11-lab](https://github.com/tyofthestars11-lab)
+**Contact:** [tyofthestars11@gmail.com](mailto:tyofthestars11@gmail.com) · **Root site:** [tyofthestars11-lab.github.io](https://tyofthestars11-lab.github.io) · **GitHub:** [tyofthestars11-lab](https://github.com/tyofthestars11-lab)
 
 **Kaggle:** [tyreejones393](https://www.kaggle.com/tyreejones393) · **Zooniverse:** [Tyofthestarz](https://www.zooniverse.org/users/Tyofthestarz) · **LinkedIn:** [tyree-jones-87314a401](https://www.linkedin.com/in/tyree-jones-87314a401)
 
